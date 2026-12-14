@@ -717,15 +717,3 @@ A `*` means "every".
 | **Schedule** | `crontab -e` · `crontab -l` · `at` · `atq` · `atrm` |
 
 ---
-
-<div align="center">
-
-### Which command did you learn first?
-
-Open an issue or start a discussion and tell me.
-
-If this helped you, ⭐ **star the repo** and share it with a tester friend.
-
-<a href="#-linux-fundamentals">↑ Back to top</a>
-
-</div>
